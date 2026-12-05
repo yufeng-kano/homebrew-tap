@@ -2,26 +2,26 @@
 class KanoProxy < Formula
   desc "Official kano-proxy CLI: expose local LLM servers as providers"
   homepage "https://github.com/yufeng-kano/kano-proxy"
-  version "2.7.0"
+  version "2.8.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.7.0/kano-proxy-2.7.0-aarch64-apple-darwin.tar.gz"
-      sha256 "feea28a2360f8a332af07ff84cebaace9e9d79e5cc11297a637d3982eb8c2bd8"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.8.0/kano-proxy-2.8.0-aarch64-apple-darwin.tar.gz"
+      sha256 "b5c7f7e4d151bfab5439bdfdcc9b4b1391f28a28f35e003669a485dadafed6bc"
     else
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.7.0/kano-proxy-2.7.0-x86_64-apple-darwin.tar.gz"
-      sha256 "d212ea8eac7dbddd3003564c0e9ab625b26eee5a9b92af929c4dcb5e7c7af3d0"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.8.0/kano-proxy-2.8.0-x86_64-apple-darwin.tar.gz"
+      sha256 "3e81d1a0357072cc6ea457bc992170798a535f1375aa04b41b119663e97d3024"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.7.0/kano-proxy-2.7.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "08c5ce8ee6c30e532cfaa03081afa73daa649fc654b97ce3a797780973623516"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.8.0/kano-proxy-2.8.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "3fd1c8310af435f477ee4c203e090b6a4c8ee59f29b010bc5a5a45044184bbe4"
     else
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.7.0/kano-proxy-2.7.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "498aa9f172ee2817fef5c5288485d07c2f8546cf63de7bfaaed51f444e5f91d2"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.8.0/kano-proxy-2.8.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "c1be86e65e43302be744b672f812893ae3305b12f7003e56a198f4a2d7d0ddd3"
     end
   end
 

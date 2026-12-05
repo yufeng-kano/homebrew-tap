@@ -2,26 +2,26 @@
 class KanoProxy < Formula
   desc "Official kano-proxy CLI: expose local LLM servers as providers"
   homepage "https://github.com/yufeng-kano/kano-proxy"
-  version "2.6.1"
+  version "2.7.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.6.1/kano-proxy-2.6.1-aarch64-apple-darwin.tar.gz"
-      sha256 "5fa3d6671f5cfb894c0a229a037b0e67f4cd215e4279df4d0d91189a33d4a1f0"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.7.0/kano-proxy-2.7.0-aarch64-apple-darwin.tar.gz"
+      sha256 "feea28a2360f8a332af07ff84cebaace9e9d79e5cc11297a637d3982eb8c2bd8"
     else
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.6.1/kano-proxy-2.6.1-x86_64-apple-darwin.tar.gz"
-      sha256 "78ea957831f622c714d16435bcf85a47ccf838eaa7210f3795ed9c97bb02adf4"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.7.0/kano-proxy-2.7.0-x86_64-apple-darwin.tar.gz"
+      sha256 "d212ea8eac7dbddd3003564c0e9ab625b26eee5a9b92af929c4dcb5e7c7af3d0"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.6.1/kano-proxy-2.6.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "51ca54b138f7356968a28a3f454c39fe046bec0a4bf7194402c192e17f6315bc"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.7.0/kano-proxy-2.7.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "08c5ce8ee6c30e532cfaa03081afa73daa649fc654b97ce3a797780973623516"
     else
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.6.1/kano-proxy-2.6.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "591ea97394203917c0edb471f0fd1471c01704b4bdd26fc7bd4dc63f4f9eaa60"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.7.0/kano-proxy-2.7.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "498aa9f172ee2817fef5c5288485d07c2f8546cf63de7bfaaed51f444e5f91d2"
     end
   end
 

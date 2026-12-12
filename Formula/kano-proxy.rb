@@ -2,26 +2,26 @@
 class KanoProxy < Formula
   desc "Official kano-proxy CLI: expose local LLM servers as providers"
   homepage "https://github.com/yufeng-kano/kano-proxy"
-  version "2.8.0"
+  version "2.9.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.8.0/kano-proxy-2.8.0-aarch64-apple-darwin.tar.gz"
-      sha256 "b5c7f7e4d151bfab5439bdfdcc9b4b1391f28a28f35e003669a485dadafed6bc"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.9.0/kano-proxy-2.9.0-aarch64-apple-darwin.tar.gz"
+      sha256 "8c997e9d0066c2daebc9795682f11c283c3d24ba7bc09c9205457ca80618dac3"
     else
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.8.0/kano-proxy-2.8.0-x86_64-apple-darwin.tar.gz"
-      sha256 "3e81d1a0357072cc6ea457bc992170798a535f1375aa04b41b119663e97d3024"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.9.0/kano-proxy-2.9.0-x86_64-apple-darwin.tar.gz"
+      sha256 "d43d7e73fb437beb1573c1607f3a9839bbea4c886e9b7cb397793cb1b8760739"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.8.0/kano-proxy-2.8.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "3fd1c8310af435f477ee4c203e090b6a4c8ee59f29b010bc5a5a45044184bbe4"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.9.0/kano-proxy-2.9.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "72289bf8ec7c7b91dd767e677b076ab6bcbdcc2480829badf15232a775e603f3"
     else
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.8.0/kano-proxy-2.8.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "c1be86e65e43302be744b672f812893ae3305b12f7003e56a198f4a2d7d0ddd3"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.9.0/kano-proxy-2.9.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "4dbd699e3549a153ce05e185e772aaba2a9075ff8a4d0021fd8fc7c53fe99b60"
     end
   end
 

@@ -2,26 +2,26 @@
 class KanoProxy < Formula
   desc "Official kano-proxy CLI: expose local LLM servers as providers"
   homepage "https://github.com/yufeng-kano/kano-proxy"
-  version "2.9.0"
+  version "2.11.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.9.0/kano-proxy-2.9.0-aarch64-apple-darwin.tar.gz"
-      sha256 "8c997e9d0066c2daebc9795682f11c283c3d24ba7bc09c9205457ca80618dac3"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.11.0/kano-proxy-2.11.0-aarch64-apple-darwin.tar.gz"
+      sha256 "814a56fe3d3cc414348860527c16d3d80f8f31bfd3b48417c4d3bb6dc3a9999c"
     else
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.9.0/kano-proxy-2.9.0-x86_64-apple-darwin.tar.gz"
-      sha256 "d43d7e73fb437beb1573c1607f3a9839bbea4c886e9b7cb397793cb1b8760739"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.11.0/kano-proxy-2.11.0-x86_64-apple-darwin.tar.gz"
+      sha256 "fe36334e716aa2d0d73155e76f418cbb5edbe254d9147743d20aa6f8d0b0c7b8"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.9.0/kano-proxy-2.9.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "72289bf8ec7c7b91dd767e677b076ab6bcbdcc2480829badf15232a775e603f3"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.11.0/kano-proxy-2.11.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "b7722b16c9dc7e5710ce3df8ca1ed3f4ac3861e95e750aeeefa7f94f741c05fe"
     else
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.9.0/kano-proxy-2.9.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "4dbd699e3549a153ce05e185e772aaba2a9075ff8a4d0021fd8fc7c53fe99b60"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.11.0/kano-proxy-2.11.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "c087bdff5e63b32bb309acdfef16d129a8c655a6191c3f155894b01f3949def3"
     end
   end
 

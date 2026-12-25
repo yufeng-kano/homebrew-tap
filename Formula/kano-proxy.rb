@@ -2,26 +2,26 @@
 class KanoProxy < Formula
   desc "Official kano-proxy CLI: expose local LLM servers as providers"
   homepage "https://github.com/yufeng-kano/kano-proxy"
-  version "2.12.0"
+  version "2.12.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.12.0/kano-proxy-2.12.0-aarch64-apple-darwin.tar.gz"
-      sha256 "f7ce3a4b6d80cf7670a5b11af397d14e55b9aa44a5bc85b2f3299b482e74acf4"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.12.1/kano-proxy-2.12.1-aarch64-apple-darwin.tar.gz"
+      sha256 "2467586f2d36ad7d2ef49b9e8f3a2edf77aba4de3cffbf8277f8d7ace9565b3b"
     else
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.12.0/kano-proxy-2.12.0-x86_64-apple-darwin.tar.gz"
-      sha256 "a3d30af0b49133d886aba46926eb4cf80871e41320fcdc07dde74dd710639489"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.12.1/kano-proxy-2.12.1-x86_64-apple-darwin.tar.gz"
+      sha256 "9bde7c0b72f1489c7ed8513b521b914883c269557612a0df89c033b78af74493"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.12.0/kano-proxy-2.12.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "9bf49501dbed3b9385f435abbe21fed7d30b7fb73f69401be372f3e672327612"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.12.1/kano-proxy-2.12.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "31e1a1a0742ebda1ef10bc2e37f0e228d5d5969da4b338ae21c66fee8e25522a"
     else
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.12.0/kano-proxy-2.12.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "5565da62981b25bb89ef445fd3d884bedd7ded063c3c6918a672be5d52e03115"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.12.1/kano-proxy-2.12.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "3e3dd625f23093d368586c52d899e3aa5e0f6b631a6c26466b69b2b40a78f2ca"
     end
   end
 

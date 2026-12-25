@@ -2,26 +2,26 @@
 class KanoProxy < Formula
   desc "Official kano-proxy CLI: expose local LLM servers as providers"
   homepage "https://github.com/yufeng-kano/kano-proxy"
-  version "2.12.1"
+  version "2.13.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.12.1/kano-proxy-2.12.1-aarch64-apple-darwin.tar.gz"
-      sha256 "2467586f2d36ad7d2ef49b9e8f3a2edf77aba4de3cffbf8277f8d7ace9565b3b"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.13.0/kano-proxy-2.13.0-aarch64-apple-darwin.tar.gz"
+      sha256 "8bc1002c41b0a5ad0f9e70b84589456b875db58f418d866a4077ef40189e8e49"
     else
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.12.1/kano-proxy-2.12.1-x86_64-apple-darwin.tar.gz"
-      sha256 "9bde7c0b72f1489c7ed8513b521b914883c269557612a0df89c033b78af74493"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.13.0/kano-proxy-2.13.0-x86_64-apple-darwin.tar.gz"
+      sha256 "d3e64ff7698bc7305b80bf79b0ff649367ae0159d6d9fc9a10fd5a8839cd4480"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.12.1/kano-proxy-2.12.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "31e1a1a0742ebda1ef10bc2e37f0e228d5d5969da4b338ae21c66fee8e25522a"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.13.0/kano-proxy-2.13.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "36f0afd7c0d03cb35aaf35a0e52530a48dccfc45b1d1125e4e4f15b01357c7de"
     else
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.12.1/kano-proxy-2.12.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "3e3dd625f23093d368586c52d899e3aa5e0f6b631a6c26466b69b2b40a78f2ca"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.13.0/kano-proxy-2.13.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "839d37c41a6a78fc9e8edf26a176019c7f63688cf8b63aaf741c11c9a60da52c"
     end
   end
 

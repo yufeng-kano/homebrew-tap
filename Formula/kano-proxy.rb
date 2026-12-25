@@ -2,26 +2,26 @@
 class KanoProxy < Formula
   desc "Official kano-proxy CLI: expose local LLM servers as providers"
   homepage "https://github.com/yufeng-kano/kano-proxy"
-  version "2.13.0"
+  version "2.14.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.13.0/kano-proxy-2.13.0-aarch64-apple-darwin.tar.gz"
-      sha256 "8bc1002c41b0a5ad0f9e70b84589456b875db58f418d866a4077ef40189e8e49"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.14.0/kano-proxy-2.14.0-aarch64-apple-darwin.tar.gz"
+      sha256 "f7fa5205754f48c9884706bd47dfa942e5abbd484dd221955f25494196c53e08"
     else
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.13.0/kano-proxy-2.13.0-x86_64-apple-darwin.tar.gz"
-      sha256 "d3e64ff7698bc7305b80bf79b0ff649367ae0159d6d9fc9a10fd5a8839cd4480"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.14.0/kano-proxy-2.14.0-x86_64-apple-darwin.tar.gz"
+      sha256 "70afb87ab04b92cf86b08e38a0533417ef7204859ad2073c116d671d9c8311b6"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.13.0/kano-proxy-2.13.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "36f0afd7c0d03cb35aaf35a0e52530a48dccfc45b1d1125e4e4f15b01357c7de"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.14.0/kano-proxy-2.14.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "07db8d534944270ffb012b0620539c3b534ed048709e8a010e4941a4110df1c0"
     else
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.13.0/kano-proxy-2.13.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "839d37c41a6a78fc9e8edf26a176019c7f63688cf8b63aaf741c11c9a60da52c"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.14.0/kano-proxy-2.14.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "ecf80d56645b1c7f4d7a4c3d353e00428b2a16dff89474f5b688b993dd33e665"
     end
   end
 

@@ -2,26 +2,26 @@
 class KanoProxy < Formula
   desc "Official kano-proxy CLI: expose local LLM servers as providers"
   homepage "https://github.com/yufeng-kano/kano-proxy"
-  version "2.14.0"
+  version "2.15.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.14.0/kano-proxy-2.14.0-aarch64-apple-darwin.tar.gz"
-      sha256 "f7fa5205754f48c9884706bd47dfa942e5abbd484dd221955f25494196c53e08"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.15.0/kano-proxy-2.15.0-aarch64-apple-darwin.tar.gz"
+      sha256 "6b4ec7cca0c1a268410fb9df24ec726b679cdb09c3ed8b6912427ecce3dc7168"
     else
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.14.0/kano-proxy-2.14.0-x86_64-apple-darwin.tar.gz"
-      sha256 "70afb87ab04b92cf86b08e38a0533417ef7204859ad2073c116d671d9c8311b6"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.15.0/kano-proxy-2.15.0-x86_64-apple-darwin.tar.gz"
+      sha256 "307f2c6f79ec53fd31fa47f0b97d776c10712b2967be37eec6aefb5b16be36cc"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.14.0/kano-proxy-2.14.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "07db8d534944270ffb012b0620539c3b534ed048709e8a010e4941a4110df1c0"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.15.0/kano-proxy-2.15.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "dfd1ffa168dd4d9ba0ce6186fe5414fe82a6181a912f4b7f288bf4a7cec4fa9e"
     else
-      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.14.0/kano-proxy-2.14.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "ecf80d56645b1c7f4d7a4c3d353e00428b2a16dff89474f5b688b993dd33e665"
+      url "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.15.0/kano-proxy-2.15.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "05745819f6f0b93a84459c4244bc27fd2f6b985fd8a1c7290682470fdbceea0f"
     end
   end
 
